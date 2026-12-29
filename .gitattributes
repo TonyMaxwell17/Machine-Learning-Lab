@@ -1,0 +1,6 @@
+*.md text eol=lf
+*.csv -text
+*.npz binary
+*.gz binary
+*.pdf binary
+*.png binary

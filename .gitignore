@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.npy
+*.log
+.env*
+.venv*/
+runs/
+assets/
+tiny.txt
+train.txt
+aviation/neural/predictions.csv
+aviation/study/results/boost_intervals.csv
+aviation/study/results/boost_flights.csv
+aviation/study/results/boost_certificates.csv

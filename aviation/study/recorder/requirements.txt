@@ -1,0 +1,12 @@
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+PyYAML==6.0.4
+matplotlib==3.11.2
+openap==2.6.2
+aviary==1.0.1
+openmdao==3.45.2
+dymos==1.16.0
+pycontrails==0.67.0
+dask==2026.11.0
+xarray==2026.12.0
