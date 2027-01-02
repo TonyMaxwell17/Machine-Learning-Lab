@@ -1,0 +1,7 @@
+# A320 Fuel Study V12 — ML / GPU Environment (Verified)
+torch==2.12.0+cu132
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.16.3
+scikit-learn==1.9.0
+matplotlib==3.11.0

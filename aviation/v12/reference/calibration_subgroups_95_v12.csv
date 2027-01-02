@@ -1,0 +1,433 @@
+model,tag,split,method,subgroup,n,picp95_pct,mpiw95_g
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,All,38760,94.24664602683178,72.10196129891378
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,Level_<=500ft,33360,97.33812949640289,61.523766761289494
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,StepClimb_>500ft,5400,75.14814814814815,137.45169644245922
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,Seen_Routes,33900,94.3038348082596,72.23753209363336
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,Unseen_Routes,4860,93.8477366255144,71.15631316290671
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,NearZero_<50g,271,92.619926199262,30.981535339485273
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,Dist_<300km,23412,94.61387322740475,28.781696874242236
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,Dist_300_1000km,12288,93.84765625,70.28744666649024
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,Dist_>1000km,3060,93.03921568627452,410.8309764994464
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,Mass_p10,12920,94.8452012383901,81.38392676465608
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,Mass_p50,12920,93.43653250773994,60.07909129954588
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,uncalibrated,Mass_p90,12920,94.45820433436532,74.84286583253935
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,All,38760,89.187306501548,50.49492233149153
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,Level_<=500ft,33360,93.28537170263789,43.086731181595695
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,StepClimb_>500ft,5400,63.87037037037037,96.26108099084806
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,Seen_Routes,33900,89.43952802359883,50.58986616694984
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,Unseen_Routes,4860,87.42798353909464,49.832659775517
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,NearZero_<50g,271,88.92988929889299,21.69719370312382
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,Dist_<300km,23412,89.51392448317102,20.156588282090034
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,Dist_300_1000km,12288,89.31477864583334,49.22416944512087
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,Dist_>1000km,3060,86.1764705882353,287.71586619825973
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,Mass_p10,12920,88.9938080495356,56.99532976608521
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,Mass_p50,12920,88.35913312693499,42.07498650890182
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,global_var_scale,Mass_p90,12920,90.20897832817337,52.41445071948757
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,All,38760,88.87512899896801,43.81964168728188
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,Level_<=500ft,33360,93.03657074340528,37.32252615664823
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,StepClimb_>500ft,5400,63.16666666666667,83.95737763208531
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,Seen_Routes,33900,89.11209439528024,43.9060174220929
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,Unseen_Routes,4860,87.22222222222223,43.2171442777976
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,NearZero_<50g,271,87.82287822878229,20.475199969179847
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,Dist_<300km,23412,89.27045959337092,17.27123002759017
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,Dist_300_1000km,12288,89.0380859375,42.57692088488422
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,Dist_>1000km,3060,85.19607843137254,251.93139560772775
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,Mass_p10,12920,88.79256965944272,49.66603690860185
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,Mass_p50,12920,88.0185758513932,36.63213915670661
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,model_specific_var_scale,Mass_p90,12920,89.81424148606811,45.16074899653717
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,All,38760,89.90196078431373,46.23815098974321
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,Level_<=500ft,33360,93.89388489208633,39.37997471197786
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,StepClimb_>500ft,5400,65.24074074074075,88.60643999460474
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,Seen_Routes,33900,90.08849557522124,46.32951355169648
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,Unseen_Routes,4860,88.60082304526749,45.600868921797556
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,NearZero_<50g,271,88.56088560885608,21.588212097765084
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,Dist_<300km,23412,90.29984623270117,18.215280747318953
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,Dist_300_1000km,12288,89.8681640625,44.920443475298384
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,Dist_>1000km,3060,86.99346405228758,265.9320817260618
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,Mass_p10,12920,90.06191950464397,52.41581599901014
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,Mass_p50,12920,88.86996904024768,38.658744896688134
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,split_conformal,Mass_p90,12920,90.77399380804954,47.639892073531364
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,All,38760,93.49845201238391,56.23359557571683
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,Level_<=500ft,33360,96.80455635491607,47.85027416473772
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,StepClimb_>500ft,5400,73.07407407407408,108.0238922924322
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,Seen_Routes,33900,93.52507374631269,56.34697295169176
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,Unseen_Routes,4860,93.3127572016461,55.44275338527446
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,NearZero_<50g,271,90.40590405904058,27.36973906760084
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,Dist_<300km,23412,93.89629249957287,22.019177734610718
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,Dist_300_1000km,12288,93.115234375,54.547762244745805
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,Dist_>1000km,3060,91.99346405228758,324.7772133753732
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,Mass_p10,12920,94.171826625387,63.87114464966756
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,Mass_p50,12920,92.46904024767801,47.088675879396746
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,empirical_route_aware,Mass_p90,12920,93.85448916408669,57.74096619808621
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,All,38760,89.7265221878225,51.22428394720956
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,Level_<=500ft,33360,93.73800959232614,43.6969285793218
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,StepClimb_>500ft,5400,64.94444444444444,97.72661266438281
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,Seen_Routes,33900,89.94985250737463,51.321942983680934
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,Unseen_Routes,4860,88.16872427983539,50.54308202614379
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,NearZero_<50g,271,88.92988929889299,22.059345749449953
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,Dist_<300km,23412,90.05638134290108,20.397031801442587
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,Dist_300_1000km,12288,89.78678385416666,49.89859165105409
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,Dist_>1000km,3060,86.9607843137255,292.40655001644313
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,Mass_p10,12920,89.6439628482972,57.86571221449107
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,Mass_p50,12920,88.80804953560371,42.70833349480175
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,October_Retro,geometry_level_route_aware,Mass_p90,12920,90.72755417956657,53.098806132335866
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,All,10800,96.97222222222223,174.77393571928897
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,Level_<=500ft,10584,97.26946334089192,173.95945709029
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,StepClimb_>500ft,216,82.4074074074074,214.68338854023983
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,Seen_Routes,7020,97.15099715099716,145.96374977523564
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,Unseen_Routes,3780,96.64021164021163,228.27856675824523
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,NearZero_<50g,41,100.0,7.580349068107115
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,Dist_<300km,5016,95.6140350877193,13.02290004686519
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,Dist_300_1000km,3768,98.51380042462846,47.11649488616563
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,Dist_>1000km,2016,97.47023809523809,815.823753175681
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,Mass_p10,3600,95.83333333333334,233.16814774463288
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,Mass_p50,3600,97.94444444444444,140.88757029126657
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,uncalibrated,Mass_p90,3600,97.13888888888889,150.26608912196752
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,All,10800,92.21296296296296,122.39883840507323
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,Level_<=500ft,10584,92.72486772486772,121.8284373456421
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,StepClimb_>500ft,216,67.12962962962963,150.3484903171995
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,Seen_Routes,7020,92.23646723646723,102.22229846922106
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,Unseen_Routes,3780,92.16931216931216,159.86955542879878
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,NearZero_<50g,41,100.0,5.308720186581519
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,Dist_<300km,5016,90.59011164274322,9.120283478434894
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,Dist_300_1000km,3768,93.81634819532908,32.99693526984396
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,Dist_>1000km,2016,93.25396825396825,571.3430856895782
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,Mass_p10,3600,91.36111111111111,163.29385911892464
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,Mass_p50,3600,94.08333333333333,98.66731488533358
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,global_var_scale,Mass_p90,3600,91.19444444444444,105.23534121096154
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,All,10800,91.97222222222223,104.77851304972364
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,Level_<=500ft,10584,92.47921390778534,104.16677902428407
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,StepClimb_>500ft,216,67.12962962962963,134.75348029626272
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,Seen_Routes,7020,91.8945868945869,87.62895216354819
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,Unseen_Routes,3780,92.11640211640211,136.6276975526209
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,NearZero_<50g,41,100.0,4.388073084685157
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,Dist_<300km,5016,90.62998405103669,7.795346685844887
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,Dist_300_1000km,3768,93.63057324840764,28.536581676101484
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,Dist_>1000km,2016,92.2123015873016,488.58166776054907
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,Mass_p10,3600,91.08333333333334,139.94897051783863
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,Mass_p50,3600,93.80555555555556,84.56032743171798
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,model_specific_var_scale,Mass_p90,3600,91.02777777777777,89.82624119961427
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,All,10800,93.1574074074074,110.5041365066978
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,Level_<=500ft,10584,93.65079365079364,109.85415136475825
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,StepClimb_>500ft,216,68.98148148148148,142.35340846173528
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,Seen_Routes,7020,93.14814814814815,92.42188753109363
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,Unseen_Routes,3780,93.17460317460318,144.08545603281985
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,NearZero_<50g,41,100.0,4.621362986405835
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,Dist_<300km,5016,91.92583732057416,8.22075489445846
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,Dist_300_1000km,3768,94.79830148619958,30.1066849907178
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,Dist_>1000km,2016,93.15476190476191,515.2615965658274
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,Mass_p10,3600,92.16666666666666,147.60430610542187
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,Mass_p50,3600,94.91666666666667,89.18480890226782
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,split_conformal,Mass_p90,3600,92.38888888888889,94.72329451240373
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,All,10800,96.25,133.50968180492308
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,Level_<=500ft,10584,96.63643235071805,132.64696000301703
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,StepClimb_>500ft,216,77.31481481481481,175.78305009831746
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,Seen_Routes,7020,96.26780626780626,111.74028422584968
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,Unseen_Routes,3780,96.21693121693121,173.9385630232022
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,NearZero_<50g,41,100.0,5.4870054813603
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,Dist_<300km,5016,95.17543859649122,9.925105694919099
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,Dist_300_1000km,3768,97.77070063694268,36.55772820360803
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,Dist_>1000km,2016,96.08134920634922,622.2076951667955
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,Mass_p10,3600,95.27777777777777,178.43172162585094
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,Mass_p50,3600,97.22222222222221,107.8124233833035
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,empirical_route_aware,Mass_p90,3600,96.25,114.28490040561476
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,All,10800,92.86111111111111,123.86526341137885
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Level_<=500ft,10584,93.3390022675737,123.26409321358719
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,StepClimb_>500ft,216,69.44444444444444,153.32260310317116
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Seen_Routes,7020,92.84900284900284,103.46906282854039
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Unseen_Routes,3780,92.88359788359787,161.74392163665024
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,NearZero_<50g,41,100.0,5.337279911165774
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Dist_<300km,5016,91.32775119617224,9.226011727594551
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Dist_300_1000km,3768,94.47983014861995,33.444272835548716
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Dist_>1000km,2016,93.65079365079364,578.0997767722864
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Mass_p10,3600,91.83333333333333,165.29297055476454
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Mass_p50,3600,94.55555555555556,99.86925174737203
+"PI-FuelPot-MLP-NoWind (31k, V12)",PI_FuelPot_MLP_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Mass_p90,3600,92.19444444444444,106.43356793199996
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,All,38760,95.39731682146542,61.46108217911479
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,Level_<=500ft,33360,98.92685851318946,54.67795652230408
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,StepClimb_>500ft,5400,73.59259259259258,103.36572512563433
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,Seen_Routes,33900,95.84660766961652,61.916218428823186
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,Unseen_Routes,4860,92.2633744855967,58.28636636324766
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,NearZero_<50g,271,95.20295202952029,28.75952769074317
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,Dist_<300km,23412,96.23697249273877,25.417922894623715
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,Dist_300_1000km,12288,94.54752604166666,61.63199163737348
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,Dist_>1000km,3060,92.38562091503269,336.5402683704293
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,Mass_p10,12920,95.61919504643963,72.71795542853008
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,Mass_p50,12920,95.3328173374613,50.27189326619958
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,uncalibrated,Mass_p90,12920,95.23993808049536,61.39339784261475
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,All,38760,93.56811145510837,49.875733424541025
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,Level_<=500ft,33360,97.76378896882494,44.37121975427541
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,StepClimb_>500ft,5400,67.64814814814815,83.88139565418197
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,Seen_Routes,33900,94.14159292035397,50.24507697427134
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,Unseen_Routes,4860,89.5679012345679,47.299448170249335
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,NearZero_<50g,271,92.25092250922509,23.338387247054353
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,Dist_<300km,23412,94.50709038100119,20.626671408148148
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,Dist_300_1000km,12288,92.93619791666666,50.014426631325136
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,Dist_>1000km,3060,88.92156862745098,273.10278499409236
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,Mass_p10,12920,93.6609907120743,59.01069801474261
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,Mass_p50,12920,93.44427244582043,40.795694745250934
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,global_var_scale,Mass_p90,12920,93.59907120743034,49.82080751362955
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,All,38760,92.9360165118679,40.59391581625715
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,Level_<=500ft,33360,97.11031175059952,36.00317412299337
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,StepClimb_>500ft,5400,67.14814814814815,68.95449783242009
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,Seen_Routes,33900,93.55162241887905,40.8671305701604
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,Unseen_Routes,4860,88.64197530864197,38.68815858224069
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,NearZero_<50g,271,90.40590405904058,21.77177507722629
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,Dist_<300km,23412,93.87493593029215,16.515331217278426
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,Dist_300_1000km,12288,92.1630859375,40.52008039281183
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,Dist_>1000km,3060,88.85620915032679,225.11519435043573
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,Mass_p10,12920,92.94891640866874,48.3058133210438
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,Mass_p50,12920,92.83281733746131,33.356990518978165
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,model_specific_var_scale,Mass_p90,12920,93.02631578947368,40.1189436087495
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,All,38760,94.2982456140351,46.263562724248594
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,Level_<=500ft,33360,98.10551558752998,41.0398461767719
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,StepClimb_>500ft,5400,70.77777777777777,78.53452272866015
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,Seen_Routes,33900,94.80825958702064,46.57695770533923
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,Unseen_Routes,4860,90.74074074074075,44.07753600429542
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,NearZero_<50g,271,94.4649446494465,24.611158913701264
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,Dist_<300km,23412,95.10934563471723,18.84270576184526
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,Dist_300_1000km,12288,93.58723958333334,46.19381344827844
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,Dist_>1000km,3060,90.94771241830065,256.3400928899048
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,Mass_p10,12920,94.3498452012384,55.03121435117652
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,Mass_p50,12920,94.23374613003097,38.00433357559424
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,split_conformal,Mass_p90,12920,94.31114551083591,45.75514024597503
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,All,38760,97.45872033023736,66.12890012395707
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,Level_<=500ft,33360,99.28057553956835,58.05934394506223
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,StepClimb_>500ft,5400,86.20370370370371,115.98082496246303
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,Seen_Routes,33900,97.81120943952803,66.42752600199113
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,Unseen_Routes,4860,95.0,64.04589245618882
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,NearZero_<50g,271,96.6789667896679,50.98129106013805
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,Dist_<300km,23412,97.51409533572527,25.444804812622177
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,Dist_300_1000km,12288,97.27376302083334,65.01049346695821
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,Dist_>1000km,3060,97.77777777777777,381.89328588545214
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,Mass_p10,12920,97.58513931888545,80.17360461050829
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,Mass_p50,12920,97.26780185758514,55.15934015170344
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,empirical_route_aware,Mass_p90,12920,97.52321981424149,63.053755609659504
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,All,38760,87.24716202270382,32.58707729031851
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,Level_<=500ft,33360,92.47901678657074,28.959931001275454
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,StepClimb_>500ft,5400,54.925925925925924,54.99478103151782
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,Seen_Routes,33900,87.97345132743362,32.82083355944904
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,Unseen_Routes,4860,82.18106995884774,30.956555166136386
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,NearZero_<50g,271,86.34686346863468,15.776168701056939
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,Dist_<300km,23412,88.66820433965488,13.4008209777339
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,Dist_300_1000km,12288,86.39322916666666,32.62502833436945
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,Dist_>1000km,3060,79.80392156862746,179.2283486501005
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,Mass_p10,12920,86.8421052631579,38.63318081959842
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,Mass_p50,12920,87.73219814241486,26.697236220716942
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,October_Retro,geometry_level_route_aware,Mass_p90,12920,87.1671826625387,32.43081483064017
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,All,10800,97.5925925925926,151.01945966213228
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,Level_<=500ft,10584,97.78911564625851,151.3474199174945
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,StepClimb_>500ft,216,87.96296296296296,134.94940714938434
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,Seen_Routes,7020,96.9088319088319,117.74020400024764
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,Unseen_Routes,3780,98.86243386243386,212.82379160563235
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,NearZero_<50g,41,100.0,8.337696598049
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,Dist_<300km,5016,97.4481658692185,13.556996117045102
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,Dist_300_1000km,3768,97.95647558386412,44.72027076850631
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,Dist_>1000km,2016,97.27182539682539,691.7174065338287
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,Mass_p10,3600,97.72222222222223,203.06120674406034
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,Mass_p50,3600,98.55555555555556,124.96868823695776
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,uncalibrated,Mass_p90,3600,96.5,125.0284840053788
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,All,10800,95.77777777777777,122.55245181130688
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,Level_<=500ft,10584,96.08843537414967,122.81859190663775
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,StepClimb_>500ft,216,80.55555555555556,109.51158714009293
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,Seen_Routes,7020,94.74358974358974,95.54630051832923
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,Unseen_Routes,3780,97.6984126984127,172.70673278397965
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,NearZero_<50g,41,100.0,6.766049639137413
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,Dist_<300km,5016,95.89314194577354,11.00151673868587
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,Dist_300_1000km,3768,96.52335456475583,36.29054719575456
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,Dist_>1000km,2016,94.09722222222221,561.3294096067771
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,Mass_p10,3600,95.77777777777777,164.7843848065845
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,Mass_p50,3600,97.05555555555556,101.4122231488969
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,global_var_scale,Mass_p90,3600,94.5,101.46074747843917
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,All,10800,95.42592592592592,99.05983912340281
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,Level_<=500ft,10584,95.73885109599395,99.19947331683088
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,StepClimb_>500ft,216,80.0925925925926,92.21776364542798
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,Seen_Routes,7020,94.35897435897435,77.41279380644087
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,Unseen_Routes,3780,97.4074074074074,139.26149471204639
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,NearZero_<50g,41,97.5609756097561,5.181042141773405
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,Dist_<300km,5016,95.85326953748007,8.82828666012012
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,Dist_300_1000km,3768,96.31104033970276,29.267929517356343
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,Dist_>1000km,2016,92.70833333333334,454.008937611205
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,Mass_p10,3600,95.52777777777777,133.91651769144818
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,Mass_p50,3600,96.61111111111111,81.89513730159409
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,model_specific_var_scale,Mass_p90,3600,94.1388888888889,81.36786237716616
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,All,10800,96.55555555555554,112.94628449014142
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,Level_<=500ft,10584,96.80650037792896,113.1112040839127
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,StepClimb_>500ft,216,84.25925925925925,104.86522439534916
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,Seen_Routes,7020,95.78347578347578,88.25135110618257
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,Unseen_Routes,3780,97.98941798941799,158.80830363177927
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,NearZero_<50g,41,100.0,5.929306983492747
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,Dist_<300km,5016,97.00956937799043,10.070888763659859
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,Dist_300_1000km,3768,97.0276008492569,33.376637702052086
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,Dist_>1000km,2016,94.54365079365078,517.6295255921017
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,Mass_p10,3600,96.66666666666667,152.63314315403778
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,Mass_p50,3600,97.52777777777779,93.38139766756791
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,split_conformal,Mass_p90,3600,95.47222222222223,92.82431264881859
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,All,10800,99.18518518518519,157.70811606643326
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,Level_<=500ft,10584,99.25359032501889,157.52345781918305
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,StepClimb_>500ft,216,95.83333333333334,166.75637018169238
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,Seen_Routes,7020,99.13105413105413,124.22542324334852
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,Unseen_Routes,3780,99.28571428571429,219.89025988073348
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,NearZero_<50g,41,100.0,6.697654768040232
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,Dist_<300km,5016,99.76076555023924,13.707695329865581
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,Dist_300_1000km,3768,99.36305732484077,46.23883064008232
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,Dist_>1000km,2016,97.42063492063492,724.3362797078586
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,Mass_p10,3600,98.88888888888889,217.0829957465876
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,Mass_p50,3600,99.16666666666667,129.96895071172526
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,empirical_route_aware,Mass_p90,3600,99.5,126.0724017409869
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,All,10800,90.57407407407408,79.88077782857972
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Level_<=500ft,10584,91.03363567649282,80.03344503260536
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,StepClimb_>500ft,216,68.05555555555556,72.40008483132337
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Seen_Routes,7020,88.6039886039886,62.32795265764444
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Unseen_Routes,3780,94.23280423280424,112.47888171745952
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,NearZero_<50g,41,97.5609756097561,4.329849970037291
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Dist_<300km,5016,91.78628389154704,7.153114286306363
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Dist_300_1000km,3768,91.6135881104034,23.635377356723488
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Dist_>1000km,2016,85.61507936507937,365.9594630002054
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Mass_p10,3600,91.5,107.61011666971419
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Mass_p50,3600,92.55555555555556,66.07893965749813
+"PI-FuelPot-LSTM-NoWind (33k, V12)",PI_FuelPot_LSTM_NoWind_V12,Locked_Holdout,geometry_level_route_aware,Mass_p90,3600,87.66666666666667,65.95327715852682
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,All,38760,88.0701754385965,89.3480778451824
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,Level_<=500ft,33360,90.57553956834532,81.53518019401858
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,StepClimb_>500ft,5400,72.5925925925926,137.61442333459448
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,Seen_Routes,33900,88.88200589970502,90.71095402539471
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,Unseen_Routes,4860,82.4074074074074,79.84159584740523
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,NearZero_<50g,271,87.82287822878229,48.42050809521182
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,Dist_<300km,23412,88.5998633179566,39.67992730422663
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,Dist_300_1000km,12288,87.27213541666666,101.49342084032563
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,Dist_>1000km,3060,87.22222222222223,420.58623658391986
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,Mass_p10,12920,90.5185758513932,110.39761859719837
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,Mass_p50,12920,86.88854489164086,72.75640427278661
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,uncalibrated,Mass_p90,12920,86.80340557275542,84.89021066556221
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,All,38760,87.48968008255935,86.78483762811452
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,Level_<=500ft,33360,90.05395683453237,79.19607835747634
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,StepClimb_>500ft,5400,71.64814814814815,133.66650601116817
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,Seen_Routes,33900,88.3362831858407,88.10861527235096
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,Unseen_Routes,4860,81.5843621399177,77.55107998621835
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,NearZero_<50g,271,86.71586715867159,47.03140833309309
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,Dist_<300km,23412,88.07449171365111,38.54157953078308
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,Dist_300_1000km,12288,86.65364583333334,98.58175195678797
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,Dist_>1000km,3060,86.37254901960785,408.52035243333813
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,Mass_p10,12920,90.0,107.23050384015586
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,Mass_p50,12920,86.24613003095976,70.6691501764601
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,global_var_scale,Mass_p90,12920,86.22291021671826,82.4548588677276
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,All,38760,88.32559339525284,70.88576378290158
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,Level_<=500ft,33360,90.64148681055157,64.6514699288867
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,StepClimb_>500ft,5400,74.01851851851852,109.39984581437133
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,Seen_Routes,33900,89.0589970501475,72.01411594550227
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,Unseen_Routes,4860,83.20987654320989,63.015159191921505
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,NearZero_<50g,271,85.23985239852398,43.72240361977907
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,Dist_<300km,23412,88.91594054331112,30.86615693149991
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,Dist_300_1000km,12288,87.27213541666666,80.01408261306975
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,Dist_>1000km,3060,88.0392156862745,340.41852646914657
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,Mass_p10,12920,90.68885448916409,87.94306213779011
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,Mass_p50,12920,86.86532507739938,57.952069958969375
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,model_specific_var_scale,Mass_p90,12920,87.42260061919505,66.76215925194528
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,All,38760,89.38080495356037,73.70769859477578
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,Level_<=500ft,33360,91.50479616306954,67.21887936257947
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,StepClimb_>500ft,5400,76.25925925925927,113.79418185145514
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,Seen_Routes,33900,90.08554572271386,74.88884831790124
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,Unseen_Routes,4860,84.46502057613169,65.46881472359196
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,NearZero_<50g,271,85.23985239852398,46.744287495772674
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,Dist_<300km,23412,89.92824192721682,31.990113682658187
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,Dist_300_1000km,12288,88.3056640625,83.11333038322068
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,Dist_>1000km,3060,89.50980392156863,355.11805628957507
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,Mass_p10,12920,91.67956656346749,91.50434114349612
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,Mass_p50,12920,87.97213622291021,60.298667346312854
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,split_conformal,Mass_p90,12920,88.4907120743034,69.32008729451834
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,All,38760,93.43395252837978,90.16669284204647
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,Level_<=500ft,33360,94.84112709832134,82.20410340635094
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,StepClimb_>500ft,5400,84.74074074074073,139.3578009114544
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,Seen_Routes,33900,93.90855457227138,91.64473424763356
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,Unseen_Routes,4860,90.12345679012346,79.85689785245752
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,NearZero_<50g,271,88.92988929889299,60.563615327411945
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,Dist_<300km,23412,93.8065949085939,38.70318881130502
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,Dist_300_1000km,12288,92.7490234375,101.31673830015131
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,Dist_>1000km,3060,93.33333333333333,439.137868586663
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,Mass_p10,12920,95.09287925696594,112.18816626588836
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,Mass_p50,12920,92.47678018575851,73.9237564027181
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,empirical_route_aware,Mass_p90,12920,92.73219814241486,84.38815585753295
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,All,38760,84.56914344685242,75.35490373802092
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,Level_<=500ft,33360,87.52697841726619,68.76755956355646
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,StepClimb_>500ft,5400,66.2962962962963,116.05005219360149
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,Seen_Routes,33900,85.43657817109145,76.50214246584474
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,Unseen_Routes,4860,78.51851851851852,67.35255952542268
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,NearZero_<50g,271,84.87084870848709,40.35600434091186
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,Dist_<300km,23412,85.28959507944643,33.495618367864964
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,Dist_300_1000km,12288,83.95182291666666,85.62255371838957
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,Dist_>1000km,3060,81.5359477124183,354.3878142371457
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,Mass_p10,12920,87.27554179566563,93.09070459530845
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,Mass_p50,12920,83.47523219814241,61.35016563607098
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,October_Retro,geometry_level_route_aware,Mass_p90,12920,82.95665634674923,71.62384098268335
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,All,10800,90.72222222222223,207.9590131303494
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,Level_<=500ft,10584,91.1281179138322,208.42477760678307
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,StepClimb_>500ft,216,70.83333333333334,185.1365537850989
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,Seen_Routes,7020,89.07407407407408,165.90159470175794
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,Unseen_Routes,3780,93.78306878306879,286.0656473548763
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,NearZero_<50g,41,100.0,27.17654586982743
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,Dist_<300km,5016,91.94577352472089,25.11959338361389
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,Dist_300_1000km,3768,90.10084925690022,97.10672744705887
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,Dist_>1000km,2016,88.83928571428571,870.069103360639
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,Mass_p10,3600,91.0,282.396854894143
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,Mass_p50,3600,91.27777777777779,175.32211090636685
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,uncalibrated,Mass_p90,3600,89.88888888888889,166.15807359053835
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,All,10800,90.42592592592592,201.99303245328215
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,Level_<=500ft,10584,90.82577475434618,202.4454349608132
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,StepClimb_>500ft,216,70.83333333333334,179.8253095842601
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,Seen_Routes,7020,88.8034188034188,161.14216786381206
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,Unseen_Routes,3780,93.43915343915344,277.85892383372664
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,NearZero_<50g,41,100.0,26.39689826000156
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,Dist_<300km,5016,91.74641148325358,24.398956146080494
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,Dist_300_1000km,3768,89.83545647558387,94.32090513120059
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,Dist_>1000km,2016,88.24404761904762,845.1083412362814
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,Mass_p10,3600,90.69444444444444,274.29538261745444
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,Mass_p50,3600,91.05555555555556,170.2924259209202
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,global_var_scale,Mass_p90,3600,89.52777777777777,161.3912888214717
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,All,10800,90.75925925925927,163.32096118182838
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,Level_<=500ft,10584,91.15646258503402,163.61165183170354
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,StepClimb_>500ft,216,71.29629629629629,149.07711933794587
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,Seen_Routes,7020,89.05982905982906,129.95976650090788
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,Unseen_Routes,3780,93.91534391534393,225.2774655892521
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,NearZero_<50g,41,97.5609756097561,20.277936734077162
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,Dist_<300km,5016,92.44417862838915,19.594435913441394
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,Dist_300_1000km,3768,90.15392781316348,75.62042752174966
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,Dist_>1000km,2016,87.6984126984127,684.8427179166526
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,Mass_p10,3600,91.16666666666666,222.41573446720594
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,Mass_p50,3600,91.19444444444444,137.6519521344566
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,model_specific_var_scale,Mass_p90,3600,89.91666666666667,129.89519694382255
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,All,10800,91.58333333333334,169.5372208544415
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,Level_<=500ft,10584,91.94066515495088,169.82591581505406
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,StepClimb_>500ft,216,74.07407407407408,155.39116778442653
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,Seen_Routes,7020,90.0,134.85068026673176
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,Unseen_Routes,3780,94.52380952380952,233.95508194590244
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,NearZero_<50g,41,97.5609756097561,20.866167335377227
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,Dist_<300km,5016,93.10207336523126,20.31712206864911
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,Dist_300_1000km,3768,90.89702760084926,78.3889266740495
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,Dist_>1000km,2016,89.0873015873016,711.1715402895862
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,Mass_p10,3600,91.80555555555556,230.98916693069688
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,Mass_p50,3600,91.75,142.88562657297112
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,split_conformal,Mass_p90,3600,91.19444444444444,134.73686905965653
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,All,10800,94.69444444444444,206.22919550777615
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,Level_<=500ft,10584,94.88851095993954,206.52729854209213
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,StepClimb_>500ft,216,85.18518518518519,191.62214682629076
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,Seen_Routes,7020,93.81766381766383,163.7992463751008
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,Unseen_Routes,3780,96.32275132275132,285.02767246845883
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,NearZero_<50g,41,100.0,24.627290124008482
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,Dist_<300km,5016,95.43460925039872,24.6200198940215
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,Dist_300_1000km,3768,94.0552016985138,94.89811520670013
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,Dist_>1000km,2016,94.04761904761905,866.173211109486
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,Mass_p10,3600,94.72222222222221,281.4322510913044
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,Mass_p50,3600,94.44444444444444,173.78186565969423
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,empirical_route_aware,Mass_p90,3600,94.91666666666667,163.47346977232965
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,All,10800,87.46296296296296,175.4723097069818
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,Level_<=500ft,10584,87.87792894935752,175.869098897443
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,StepClimb_>500ft,216,67.12962962962963,156.02963937438432
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,Seen_Routes,7020,85.56980056980056,140.00004148268144
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,Unseen_Routes,3780,90.97883597883597,241.34937926639668
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,NearZero_<50g,41,97.5609756097561,22.9832716316365
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,Dist_<300km,5016,89.45374800637958,21.202194525859102
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,Dist_300_1000km,3768,87.18152866242038,81.96798198354261
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,Dist_>1000km,2016,83.03571428571429,734.0750897716795
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,Mass_p10,3600,88.0,238.25169516499716
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,Mass_p50,3600,88.63888888888889,147.93488612431653
+"PI-ResLSTM (Full, Pure NLL, V11)",PI_ResLSTM_Full_NLL,Locked_Holdout,geometry_level_route_aware,Mass_p90,3600,85.75,140.2303478316317

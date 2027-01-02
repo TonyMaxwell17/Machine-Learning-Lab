@@ -2,7 +2,15 @@
 
 PyTorch experiments in aircraft fuel modelling, time series and language modelling, alongside a small OpenCV tracking exercise.
 
-## A320 · Does a sequence model need the temperature sequence?
+## [V12 · Physics-informed CUDA training](aviation/v12/)
+
+Compare an LSTM and an MLP using a shared fuel potential, a cubic prior and 16-step profiles. The LSTM has a lower median absolute error on the locked cohort, while the MLP has the lower mean. [Training code](aviation/v12/scripts/03b_train_exact_potential_and_param_matched.py) · [Windows CUDA setup in English and Chinese](https://github.com/TonyMaxwell17/CUDA-Setup-Windows)
+
+![V12 model error comparison](aviation/v12/figures/replayed_error_comparison.png)
+
+The 15-fit CUDA replay reproduced all validation, October and locked-cohort numeric metrics except measured training durations. See the [replay record](aviation/v12/reference/gpu_replay.json).
+
+## A320 V8.1 · Does a sequence model need the temperature sequence?
 
 [Training loop](aviation/neural/train.py) · [Independent NumPy inference](aviation/neural/predict_verify.py) · [Data and methods](aviation/) · [Full metrics](aviation/neural/metrics.csv)
 
@@ -44,4 +52,4 @@ The script reconstructs all three sequence LSTMs from plain arrays, checks their
 
 [Language setup](language/) · [Time-series setup](time-series/) · [Vision setup](vision/)
 
-The aviation study is joint work by Shanwei Yang and Zhiye Xu. This repository packages the machine learning portion of V8.1 and revised versions of earlier exercises. [Source credits, limits and reproduction details](aviation/README.md) accompany the data. The older [Transformer](https://github.com/TonyMaxwell17/LLM_Training-Transformer) and [vision](https://github.com/TonyMaxwell17/AI-Face-Recognition) projects remain available separately.
+The aviation study is joint work by Shanwei Yang and Zhiye Xu. This repository packages the machine learning studies from V8.1 and V12 and revised versions of earlier exercises. [Source credits, limits and reproduction details](aviation/README.md) accompany the data. The older [Transformer](https://github.com/TonyMaxwell17/LLM_Training-Transformer) and [vision](https://github.com/TonyMaxwell17/AI-Face-Recognition) projects remain available separately.
